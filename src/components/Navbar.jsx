@@ -4,7 +4,7 @@ import { useState } from "react";
 function Navbar() {
   const [active, setActive] = useState("Home");
 
-  const links = ["Home", "About", "Services", "Contact"];
+  const links = ["home", "cbout", "cervices", "contact"];
 
   return (
     <nav className="w-full px-6 py-5">
