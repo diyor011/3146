@@ -1,4 +1,5 @@
 import Calendar from "./components/Calendar";
+import Carousel from "./components/Carusel";
 
 function App() {
   return (
