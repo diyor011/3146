@@ -1,11 +1,20 @@
-import React from 'react'
+import Calendar from "./components/Calendar";
+import Card from "./components/Card";
+import Carousel from "./components/Carusel";
+import Footer from "./components/Footer";
+import Navbar from "./components/Navbar";
 
-const App = () => {
+function App() {
   return (
     <div>
+      <Navbar/>
+      <Carousel />
+      <Calendar />
       <Card/>
+      <Footer />
+      
     </div>
-  )
+  );
 }
 
-export default App
+export default App;
