@@ -6,8 +6,7 @@ import { Link } from "react-router-dom";
 function Navbar() {
   const [active, setActive] = useState("Home");
 
-  const links = [<Link to="/home" className=''>Home</Link>
-, "About", "Services", "Contact", 
+  const links = ["Home", "About", "Services", "Contact", 
   <Link to="/comments" className=''>comments</Link>
   ];
 
