@@ -22,7 +22,7 @@ const router = createBrowserRouter([
 
       },
       {
-        path:"comment",
+        path:"comments",
         element:<Comment />
       }
     ]
