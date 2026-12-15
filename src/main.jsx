@@ -18,6 +18,10 @@ const router = createBrowserRouter([
         element: <Home />,
         index: true
 
+      },
+      {
+        path:"comment",
+        element:<Comment />
       }
     ]
   }
