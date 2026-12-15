@@ -38,7 +38,7 @@ useEffect(() => {
 
 
 
-const filterComments = data.filter(item => item.title)
+const filterComments = data.filter(item => item.body)
 
 
    return (
@@ -46,18 +46,14 @@ const filterComments = data.filter(item => item.title)
       <div className='flex flex-wrap justify-center gap-4'>
       {filterComments.map(item => (
         <div key={item.id} className="card bg-base-100 w-96 shadow-sm">
-  <figure>
-    <img
-      src=""
-      alt="" />
-  </figure>
-  <div className="card-body">
-            <h2 className="card-title">{item.id}</h2>
-    <h2 className="card-title">{item.id.username}</h2>
-    <h2 className="card-title">{item.id.fullName}</h2>
-    <h2 className="card-title">{item.body}</h2>
-    <h2 className="card-title">{item.likes}</h2>
-    <h2 className="card-title">{item.postId}</h2>
+  
+  <div className="card-body text-gray-500">
+    <h2 className="card-title">ID:  {item.id}</h2>
+    <h2 className="card-title">Username:  {item.user.username}</h2>
+    <h2 className="card-title">Fullname:  {item.user.fullName}</h2>
+    <h2 className="card-title">Comments:  {item.body}</h2>
+    <h2 className="card-title">Likes:     {item.likes}</h2>
+    <h2 className="card-title">PostID:    {item.postId}</h2>
     <div className="card-actions justify-end">
     </div>
   </div>
