@@ -8,6 +8,7 @@ import Home from './pages/Home.jsx'
 import Company from './pages/Compony.jsx'
 import Projects from './pages/Projects.jsx'
 import Comment from './pages/Comment.jsx'
+import ErrorPage from './components/ErrorPage.jsx'
 
 
 
@@ -33,6 +34,10 @@ const router = createBrowserRouter([
       }, {
         path: "comments",
         element: <Comment />
+      },
+      {
+        path : "*",
+        element: <ErrorPage/>
       }
     ]
   }

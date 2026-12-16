@@ -7,8 +7,17 @@ function Navbar() {
   const [active, setActive] = useState("Home");
 
   // const links = ["home", "cbout", "cervices", "contact", "compony","projects"];
-  const links = ["Home", "About", "Services", "Contact", 
-  <Link to="/comments" className=''>Comments</Link>
+  const links = [
+    <Link to="/" className=''>Home</Link>
+    ,
+    <Link to="/about" className=''>About</Link>
+    ,
+    <Link to="/services" className=''>Services</Link>
+    ,
+    <Link to="/compony" className=''>Compony</Link>,
+    <Link to="/projects" className=''>projects</Link>,
+    <Link to="/comments" className=''>Comments</Link>
+    ,
   ];
 
   return (
@@ -24,11 +33,10 @@ function Navbar() {
             <button
               key={link}
               onClick={() => setActive(link)}
-              className={`px-6 py-3 rounded-full transition-all duration-300 ${
-                active === link
-                  ? "bg-purple-700 text-white"
-                  : "text-gray-300 hover:bg-purple-500/20"
-              }`}
+              className={`px-6 py-3 rounded-full transition-all duration-300 ${active === link
+                ? "bg-purple-700 text-white"
+                : "text-gray-300 hover:bg-purple-500/20"
+                }`}
             >
               {link}
             </button>
