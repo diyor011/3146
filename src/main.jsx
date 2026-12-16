@@ -5,7 +5,7 @@ import App from './App.jsx'
 import { createBrowserRouter } from 'react-router-dom'
 import { RouterProvider } from 'react-router'
 import Home from './pages/Home.jsx'
-import Company from './pages/Company.jsx'
+import Company from './pages/Compony.jsx'
 
 
 
