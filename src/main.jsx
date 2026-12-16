@@ -6,6 +6,7 @@ import { createBrowserRouter } from 'react-router-dom'
 import { RouterProvider } from 'react-router'
 import Home from './pages/Home.jsx'
 import Company from './pages/Compony.jsx'
+import Projects from './pages/Projects.jsx'
 
 
 
@@ -23,6 +24,10 @@ const router = createBrowserRouter([
       {
         path: "company",
         element: <Company />
+      },
+      {
+        path: 'projects',
+        element: <Projects />
       }
     ]
   }
