@@ -7,7 +7,7 @@ function Navbar() {
   const [active, setActive] = useState("Home");
 
   const links = ["Home", "About", "Services", "Contact", 
-  <Link to="/comments" className=''>comments</Link>
+  <Link to="/comments" className=''>Comments</Link>
   ];
 
   return (

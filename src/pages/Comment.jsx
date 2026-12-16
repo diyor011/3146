@@ -16,7 +16,6 @@ const Comment = () => {
 
 
 const [data , setData] = useState([])
- const [input, setInput] =useState('')
 
 
 
