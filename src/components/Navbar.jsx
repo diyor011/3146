@@ -1,10 +1,15 @@
 
 import { useState } from "react";
+import { Link } from "react-router-dom";
+
 
 function Navbar() {
   const [active, setActive] = useState("Home");
 
-  const links = ["home", "cbout", "cervices", "contact", "compony","projects"];
+  // const links = ["home", "cbout", "cervices", "contact", "compony","projects"];
+  const links = ["Home", "About", "Services", "Contact", 
+  <Link to="/comments" className=''>Comments</Link>
+  ];
 
   return (
     <nav className="w-full px-6 py-5">
